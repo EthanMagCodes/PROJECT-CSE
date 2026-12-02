@@ -311,7 +311,7 @@ def make_button(parent, text, color, command):
 # =====================================================================
 gui = tk.Tk()
 gui.title("BudgetBuddy")
-gui.geometry("1920x1080")
+gui.geometry("1280x720")
 gui.configure(bg=BG)
 
 # Header
