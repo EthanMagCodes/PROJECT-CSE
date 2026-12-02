@@ -15,9 +15,9 @@ from library.classes_10 import Budget
 from library.functions import calc_balance, financial_status
 from library.file_manager import save_budget, load_budget
 
-# =====================================================================
+
 # SETTINGS
-# =====================================================================
+
 DATA_FILE = "budget_data.txt"
 CATEGORIES = ["Grocery", "Car", "Housing", "Bills", "Fun", "Other"]
 
@@ -36,11 +36,9 @@ CATEGORY_COLORS = {"Grocery": "#22C55E", "Car": "#3B82F6", "Housing": "#A855F7",
 
 FONT = "Segoe UI"
 
-# =====================================================================
 # DATA
 # budgets maps each category name to a Budget object, and each Budget
 # stores its own expenses in expenses_dict ({item name: amount}).
-# =====================================================================
 income = 0.0
 goal = 0.0
 budgets = {}
@@ -48,10 +46,9 @@ for name in CATEGORIES:
     budgets[name] = Budget(name)
 
 
-# =====================================================================
 # BUTTON FUNCTIONS
 # Each one validates input, updates the data, then calls refresh().
-# =====================================================================
+
 def set_income():
     """Read and validate the monthly income."""
     global income
@@ -152,11 +149,11 @@ def load_file():
     messagebox.showinfo("Loaded", "Your saved budget was loaded.")
 
 
-# =====================================================================
+
 # DISPLAY
 # refresh() rebuilds the whole display from the data after every change,
 # so the table, totals and charts always match what is stored.
-# =====================================================================
+
 def refresh():
     """Redraw the table, summary, extras and charts."""
     # Expense table
