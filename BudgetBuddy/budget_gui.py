@@ -12,8 +12,8 @@ from matplotlib.figure import Figure
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 
 from library.classes_10 import Budget
-from BudgetBuddy.library.functions import calc_balance, financial_status
-from BudgetBuddy.library.file_manager import save_budget, load_budget
+from library.functions import calc_balance, financial_status
+from library.file_manager import save_budget, load_budget
 
 # =====================================================================
 # SETTINGS
